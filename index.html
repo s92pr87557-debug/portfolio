@@ -24,39 +24,102 @@
         <a class="nav__link" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
       </nav>
     </header>
+  </div>
 
-    <main>
-      <section class="hero">
+  <main>
+    <div class="container">
+      <section class="hero" aria-labelledby="hero-title">
         <div class="hero__intro">
           <p class="badge">
             <span class="badge__dot" aria-hidden="true"></span>
-            Based in Sunnyvale, CA · Open to remote, full-time roles
+            <span class="badge__text">
+              <span>Based in Sunnyvale, California</span>
+              <span class="badge__sep" aria-hidden="true">·</span>
+              <span>Open to part-time, contract &amp; remote opportunities</span>
+            </span>
           </p>
           <p class="hero__eyebrow">Yuliia Tiutiunnyk — Junior UX/UI Designer</p>
-          <h1 class="hero__title">I design websites and apps that make complex tasks simpler.</h1>
-          <p class="hero__lead">From settling in a new country to renting from fellow students, I turn everyday tasks into clear, simple interfaces, using AI to explore ideas while making every design decision myself.</p>
+          <h1 class="hero__title" id="hero-title">I design websites and apps that make complex tasks simpler.</h1>
+          <p class="hero__lead">My background in IT recruitment and research helps me understand user needs and turn complex problems into clear, intuitive digital experiences. I use AI to explore ideas while keeping every design decision my own.</p>
           <div class="hero__ctas">
             <a class="btn btn--primary" href="#work">
-              View case studies
+              View Case Studies
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.333 8h9.334M8.667 12l4-4-4-4" stroke="currentColor" stroke-width="1.333" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
-            <a class="btn btn--secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+            <a class="btn btn--secondary" href="https://www.linkedin.com/in/yuliia-ttk/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
           </div>
         </div>
 
-        <div class="showcase" aria-hidden="true">
+        <div class="showcase" role="img" aria-label="Real Estate Redesign website home page">
           <div class="showcase__browser">
             <div class="showcase__chrome"><span></span><span></span><span></span></div>
-            <div class="showcase__shot"><img src="assets/hero-browser.png" alt=""></div>
-          </div>
-          <div class="showcase__phone"><img src="assets/hero-phone.png" alt=""></div>
-          <div class="showcase__label">
-            <span class="showcase__accent"></span>
-            Real Estate Redesign · Voices &amp; Guidance
+            <div class="showcase__shot"><img src="assets/real-estate.png" alt=""></div>
           </div>
         </div>
       </section>
-    </main>
-  </div>
+    </div>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work__inner">
+        <div class="work__header">
+          <div class="work__heading">
+            <p class="work__label">Selected Work</p>
+            <h2 class="work__title" id="work-title">Case Studies</h2>
+          </div>
+          <p class="work__note">Websites and a mobile app concept</p>
+        </div>
+        <ul class="work__cards">
+        <li class="card">
+          <div class="card__preview">
+            <img src="assets/work-voices.png" alt="Voices &amp; Guidance website home page" loading="lazy">
+          </div>
+          <div class="card__body">
+            <ul class="card__tags">
+              <li class="chip">Website</li>
+              <li class="chip">Solo UX/UI Designer</li>
+              <li class="chip">Learning project</li>
+            </ul>
+            <h3 class="card__title" id="voices-title">Voices &amp; Guidance</h3>
+            <p class="card__text">A website that guides immigrants as they adapt to life in a new country.</p>
+            <!-- No case study page yet. When it exists, replace this button with <a class="card__link" href="..."> -->
+            <button class="card__link" type="button" disabled aria-describedby="voices-title">View case study →<span class="visually-hidden"> (not available yet)</span></button>
+          </div>
+        </li>
+        <li class="card">
+          <div class="card__preview">
+            <img src="assets/real-estate.png" alt="Real Estate Redesign website home page" loading="lazy">
+          </div>
+          <div class="card__body">
+            <ul class="card__tags">
+              <li class="chip">Website</li>
+              <li class="chip">Solo UX/UI Designer</li>
+              <li class="chip">Learning project</li>
+            </ul>
+            <h3 class="card__title" id="estate-title">Real Estate Redesign</h3>
+            <p class="card__text">A redesign of an existing real estate website.</p>
+            <!-- No case study page yet. When it exists, replace this button with <a class="card__link" href="..."> -->
+            <button class="card__link" type="button" disabled aria-describedby="estate-title">View case study →<span class="visually-hidden"> (not available yet)</span></button>
+          </div>
+        </li>
+        <li class="card">
+          <div class="card__preview card__preview--contain">
+            <img src="assets/work-lendu.png" alt="Three LendU mobile app screens" loading="lazy">
+          </div>
+          <div class="card__body">
+            <ul class="card__tags">
+              <li class="chip">Mobile app</li>
+              <li class="chip">Solo UX/UI Designer</li>
+              <li class="chip chip--progress">Learning project · In progress</li>
+            </ul>
+            <h3 class="card__title" id="lendu-title">LendU</h3>
+            <p class="card__text">A mobile app concept for students to rent items from each other, with student verification and QR-code handover.</p>
+            <!-- No case study page yet. When it exists, replace this button with <a class="card__link" href="..."> -->
+            <button class="card__link" type="button" disabled aria-describedby="lendu-title">View case study →<span class="visually-hidden"> (not available yet)</span></button>
+          </div>
+        </li>
+        </ul>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
